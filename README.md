@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/playing.png" alt="Youfast playing a song, with search results in the middle and the queue on the right" width="900">
+  <img src="screenshots/playing.png" alt="The Youfast now playing screen, with the cover and controls on the left and large lyrics on the right" width="900">
 </p>
 
 ## Why Youfast
@@ -49,7 +49,7 @@ Youfast talks to YouTube Music directly, decodes the audio itself and draws ever
 - **One-click updates.** When a new version is out, Youfast offers it in a card. One click downloads it, checks it against `SHA256SUMS.txt` and restarts.
 
 <p align="center">
-  <img src="screenshots/home.png" alt="The Youfast home feed with quick picks and new releases" width="900">
+  <img src="screenshots/home.png" alt="The Youfast home page with quick picks and albums, and the queue on the right" width="900">
 </p>
 
 ## Install
